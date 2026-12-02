@@ -7,8 +7,8 @@ Software engineer
 ## Recently pushed
 
 <!-- RECENT_PUSHES:START -->
-- [aura-calendar](https://github.com/naoya25/aura-calendar) `Rust`
 - [talk-catcher](https://github.com/naoya25/talk-catcher) `Swift`
+- [aura-calendar](https://github.com/naoya25/aura-calendar) `Rust`
 - [nanpure-app](https://github.com/naoya25/nanpure-app) `TypeScript`
 - [sudocube](https://github.com/naoya25/sudocube) `TypeScript`
 - [nevertwice](https://github.com/naoya25/nevertwice) `Swift`
