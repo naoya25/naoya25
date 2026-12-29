@@ -7,11 +7,11 @@ Software engineer
 ## Recently pushed
 
 <!-- RECENT_PUSHES:START -->
+- [diff-puzzle](https://github.com/naoya25/diff-puzzle) `HTML` — 差のこし
+- [distant-thunder-garden](https://github.com/naoya25/distant-thunder-garden) `HTML` — 遠雷の庭
+- [water-puzzle](https://github.com/naoya25/water-puzzle) `HTML` — 水分け
 - [talk-catcher](https://github.com/naoya25/talk-catcher) `Swift`
 - [aura-calendar](https://github.com/naoya25/aura-calendar) `Rust`
-- [nanpure-app](https://github.com/naoya25/nanpure-app) `TypeScript`
-- [sudocube](https://github.com/naoya25/sudocube) `TypeScript`
-- [nevertwice](https://github.com/naoya25/nevertwice) `Swift`
 <!-- RECENT_PUSHES:END -->
 
 ## Recent pull requests
